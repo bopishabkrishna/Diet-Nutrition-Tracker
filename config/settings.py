@@ -20,7 +20,7 @@ DEBUG = os.environ.get("DEBUG", "True").lower() == "true"
 ALLOWED_HOSTS = [
     "127.0.0.1",
     "localhost",
-    ".onrender.com",
+    "diet-nutrition-tracker.onrender.com",
 ]
 
 # Add any additional hosts from environment variables
